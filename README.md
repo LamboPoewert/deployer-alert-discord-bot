@@ -41,7 +41,7 @@ DRY_RUN=1 node index.mjs
 
 | Your key | Poll interval | Daily budget |
 |---|---|---|
-| **Free (BASIC)** | 480 s (default) | stays inside 200 req/day |
+| **Free (BASIC)** | 480 s (default) | stays inside 200 req/day — note free keys read the alert feed on a 5-min delay (PRO+ is real-time) |
 | **PRO / ULTRA** | 60 s (default) | 10k / 100k req/day — or go real-time with the `deployer:alerts` WebSocket channel |
 
 Tier is detected automatically. State survives restarts (`state.json`) and the first boot posts at most 3 recent alerts so it never floods your channel.
